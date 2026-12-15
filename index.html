@@ -199,9 +199,9 @@
   }
   @media (max-width:820px){
     .hero{height:auto;max-height:none;min-height:0;display:flex;flex-direction:column}
-    .hero-panel{position:relative;left:auto;top:auto;width:auto;max-height:none;margin:0;border-radius:0;border:none;background:var(--petrol);backdrop-filter:none;box-shadow:none;padding:28px 22px}
-    #atlas{position:relative;inset:auto;height:440px}
-    .sites{position:relative;right:auto;bottom:auto;width:auto;border-radius:0;border:none;background:var(--petrol);backdrop-filter:none}
+    .hero-panel{position:relative;left:auto;top:auto;width:auto;max-height:none;margin:0;border-radius:0;border:none;background:var(--petrol);backdrop-filter:none;box-shadow:none;padding:28px 22px;order:1}
+    #atlas{position:relative;inset:auto;height:440px;order:2}
+    .sites{position:relative;right:auto;bottom:auto;width:auto;border-radius:0;border:none;background:var(--petrol);backdrop-filter:none;order:3}
     .sites ol{display:grid;grid-template-columns:1fr 1fr;gap:0 8px}
     .scroll-cue{display:none}
   }
@@ -554,7 +554,7 @@ base['Satellite'].addTo(atlas);
 const labels = mk.labels().addTo(atlas);
 const courseLayer = L.layerGroup(COURSE_PTS.map((p,i)=>L.marker([p[1],p[2]],{icon:pin(String.fromCharCode(65+i),true)})
   .bindPopup(`<b>${p[0]}</b><span class="pl">MS course project</span><p><a href="#research" onclick="document.querySelector('.class-list').scrollIntoView({behavior:'smooth'});return false">See academic projects</a></p>`)));
-L.control.layers(base, {'Place names':labels, 'Course projects':courseLayer}, {position:'topright', collapsed: window.innerHeight < 820}).addTo(atlas);
+L.control.layers(base, {'Place names':labels, 'Course projects':courseLayer}, {position:'topright', collapsed: window.innerHeight < 820 || window.innerWidth < 980}).addTo(atlas);
 L.control.zoom({position:'topright'}).addTo(atlas);
 L.control.scale({imperial:false, position:'bottomleft'}).addTo(atlas);
 atlas.on('click focus', ()=>atlas.scrollWheelZoom.enable());
