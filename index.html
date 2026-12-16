@@ -151,6 +151,10 @@
   .pubs li{display:grid;grid-template-columns:120px 1fr;gap:18px;padding:18px 0;border-bottom:1px solid var(--line)}
   .pubs .who{font-size:15px;color:var(--muted);display:block}
   .pubs .ttl{font-weight:600;font-size:16.5px;display:block;margin:2px 0}
+  .pubs .ttl a{color:inherit;text-decoration:none}.pubs .ttl a:hover{text-decoration:underline}
+  .pubs .who a{word-break:break-all}
+  .doi-btn{display:inline-block;margin-top:6px;padding:7px 14px;border:1px solid var(--accent-ink);border-radius:999px;font-size:14px;font-weight:600;text-decoration:none}
+  .doi-btn:hover{background:var(--accent-ink);color:#fff}
   .pubs i{color:var(--ink)}
   .pub-note{font-size:14px;color:var(--muted);margin-top:16px}
 
@@ -302,11 +306,12 @@
     <article id="p-wheat" class="feature item" data-c="agri climate">
       <div class="minimap" data-site="wheat" aria-label="Satellite map of Multan Division"></div>
       <div class="body">
-        <span class="status rev">Published, Theoretical and Applied Climatology</span>
+        <span class="status rev">Published 2027, Theoretical and Applied Climatology</span>
         <h3>Machine learning and deep learning for district-scale wheat yield prediction</h3>
         <p>My MS thesis and first-author paper. Using 25 years of MODIS and ERA5-Land data, I compared machine learning and deep learning models, including XGBoost, LSTM and TCN, for wheat yield in the four districts of Multan Division, one of Pakistan's main wheat belts.</p>
         <ul class="steps"><li>MODIS and ERA5-Land</li><li>District yield detrending</li><li>XGBoost, LSTM, TCN</li><li>Weighted ensemble</li><li>CMIP6 projections</li></ul>
         <p class="meta">First author · Python, scikit-learn, PyTorch, SHAP</p>
+        <p><a class="doi-btn" href="https://doi.org/10.1007/s00704-026-06835-2" target="_blank" rel="noopener">Read the paper · doi:10.1007/s00704-026-06835-2</a></p>
       </div>
     </article>
 
@@ -407,7 +412,7 @@
     <h2>Publications</h2>
     <p class="lede">Published papers and manuscripts under review or submitted. My name is in bold.</p>
     <ol class="pubs">
-      <li><div><span class="status rev">Published</span></div><div><span class="ttl">Evaluating machine learning and deep learning models for district-scale wheat yield prediction: A case study of Multan Division, Pakistan</span><span class="who"><b>Ahmad, A.</b>, Iqbal, J., Hussain, E., Haleem, N., Su, L., &amp; Hasan, M. <i>Theoretical and Applied Climatology</i>.</span></div></li>
+      <li><div><span class="status rev">Published</span></div><div><span class="ttl"><a href="https://doi.org/10.1007/s00704-026-06835-2" target="_blank" rel="noopener">Evaluating machine learning and deep learning models for district-scale wheat yield prediction: a case study of Multan Division, Pakistan</a></span><span class="who"><b>Ahmad, A.</b>, Iqbal, J., Hussain, E., Haleem, N., Su, L., &amp; Hasan, M. (2027). <i>Theoretical and Applied Climatology</i>, 158, 56. <a href="https://doi.org/10.1007/s00704-026-06835-2" target="_blank" rel="noopener">https://doi.org/10.1007/s00704-026-06835-2</a></span></div></li>
       <li><div><span class="status rev">Published</span></div><div><span class="ttl">Early identification and controlling factors of deforming slopes for sustainable hazard management in a glacial valley of the Karakoram using SBAS-InSAR and machine learning</span><span class="who">Khattak, M. J., Iqbal, J., <b>Ahmad, A.</b>, Wu, L., Su, L., &amp; Hasan, M. <i>Remote Sensing</i>.</span></div></li>
       <li><div><span class="status sub">Submitted</span></div><div><span class="ttl">La Niña and El Niño dry opposite sides of Asia's water towers</span><span class="who">Iqbal, J., <b>Ahmad, A.</b>, Wu, L., Su, L., &amp; Hasan, M. <i>Nature</i>.</span></div></li>
       <li><div><span class="status sub">Submitted</span></div><div><span class="ttl">Mapping above-ground biomass and biomass carbon of arid Indus Delta mangroves with Sentinel-2 red-edge vegetation indices</span><span class="who">Iqbal, J., <b>Ahmad, A.</b>, Imran, A., Hussain, E., &amp; Saleem, A. <i>Journal of Coastal Conservation</i>.</span></div></li>
